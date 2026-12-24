@@ -10,6 +10,7 @@ from .exceptions import EQ3Exception
 
 class EQ3BTThermostat(ble.BLEPeripheral):
     DISPLAY_NAME = "eQ-3 Bluetooth Thermostat"
+    DESCRIPTION = "Controls an Eqiva eQ-3 radiator thermostat through Bluetooth."
 
     POLL_AFTER_WRITE = True
 
