@@ -9,6 +9,8 @@ from .exceptions import EQ3Exception
 
 
 class EQ3BTThermostat(ble.BLEPeripheral):
+    DISPLAY_NAME = "eQ-3 Bluetooth Thermostat"
+
     POLL_AFTER_WRITE = True
 
     WRITE_HANDLE = 0x0410

@@ -10,6 +10,9 @@ readme = "README.md"
 license = {text = "Apache 2.0"}
 dependencies = []
 
+[project.entry-points."qtoggleserver.peripherals"]
+eq3bt-thermostat = "qtoggleserver.eq3bt:EQ3BTThermostat"
+
 [dependency-groups]
 dev = [
     "pre-commit",
