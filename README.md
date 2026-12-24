@@ -7,24 +7,12 @@ It provides Eqiva eQ-3 bluetooth thermostat support for qToggleServer.
 
 ## Install
 
-Install using pip:
-
-    pip install qtoggleserver-eq3bt
+Install the `qtoggleserver-eq3bt` package as shown in
+[Add-ons](https://github.com/qtoggle/qtoggleserver/wiki/Add-ons#installation), then restart qToggleServer.
 
 
 ## Usage
 
-##### `qtoggleserver.conf:`
-``` ini
-...
-peripherals = [
-    ...
-    {
-        driver = "qtoggleserver.eq3bt.EQ3BTThermostat"
-        name = "livingradiator"         # a name of your choice
-        address = "00:1A:22:AA:BB:CC"   # bluetooth address of the device
-    }
-    ...
-]
-...
-```
+In qToggleServer, open _Peripherals_, choose _Add Peripheral_ and pick _eQ-3 Bluetooth Thermostat_ as the driver. The
+form describes each field. See [Peripheral Drivers](https://github.com/qtoggle/qtoggleserver/wiki/Peripheral-Drivers)
+for more.
